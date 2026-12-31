@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-size: Arial, sans-serif;
+    background: #090d20;
+    color: #ffff;
+}
+
+.page{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: radial-gradient(circle at top, #30204d, transparent 55%),
+    #090d20;
+}
+.greeting-card {
+    width: 100%;
+    max-width: 700px;
+    min-height: 420px;
+    padding: 60px 30px;
+    border: 1px solid rgba(232, 197, 107, 0.5);
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.06);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    box-shadow: 0 0 40px rgba(160, 110, 255, 0.12);
+}
+
+.small-text {
+    color: #c8b5ed;
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.greeting-card h1{
+    font-size: clamp(35px, 7vw, 65px);
+    line-height: 1.2;
+    letter-spacing: 2px;
+}
+
+.greeting-card h1 span {
+    display: block;
+    color: #e8c56b;
+    text-shadow: 0 0 20px rgba(232, 197, 107, 0.4);
+}
+.message {
+    min-width: 450px;
+    color: #c5c2d3;
+    list-style: 1.8;
+    font-size: 16px;
+}
+
+.message-title {
+    display: inline-block;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-shadow: 0 0 15px rgba(232, 197, 107, 0.5);
+}
+.decoration {
+    color: #e8c56b;
+    font-size: 28px;
+    letter-spacing: 12px;
+}
+
+.decoration {
+    display: inline-block;
+    animation: sparkle 1.5s infinite alternate;
+}
+
+.decoration span:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.decoration span:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+
+.decoration span:nth-child(4) {
+    animation-delay: 0.9s;
+}
+
+
+.decoration span:nth-child(5) {
+    animation-delay: 1.2s;
+}
+
+@keyframes sparkle {
+    from {
+        opacity: 0.4;
+        transform: scale(0.8);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1.3);
+    }
+}
+.signature {
+    color: #e8c56b;
+    font-style: italic;
+    font-size: 15px;
+}
+
+.personal-area {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.personal-area input{
+    padding: 14px;
+    max-width: 350px;
+    width: 100%;
+    border: 1px solid #62547c;
+    border-radius: 10px;
+    background: #171c35;
+    color: #ffffff;
+    font-size: 15px;
+    outline: none;
+}
+
+.personal-area input {
+    border-color: #e8c56b;
+}
+
+.personal-area button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #e8c56b;
+    color: #171426;
+    cursor: pointer;
+}
+
+.personal-area button:hover {
+    background: #f5d98e;
+}
+
+#personalMessage{
+    color: #e8c56b;
+    font-size: 18px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+@media (max-width: 500px) {
+    .greeting-card {
+        min-height: 300px;
+        padding: 40px, 20px;
+        gap: 20px;
+    }
+    .greeting-card h1{
+        font-size: clamp(30px, 9vw, 42px);
+    }
+    .message-title {
+        font-size: 20px;
+    }
+    .personal-area button {
+        width: 100%;
+        max-width: 300px;
+    }
+    .small-text {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+    .decoration {
+        font-size: 23px;
+        letter-spacing: 7px;
+    }
+    .message {
+        font-size: 14px;
+    }
+}
